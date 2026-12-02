@@ -33,7 +33,7 @@ brews:
       owner: DanielAndreassen97
       name: homebrew-tap
     homepage: https://github.com/DanielAndreassen97/futils
-    description: Interactive CLI for working with Microsoft Fabric — run notebooks, move items, manage workspaces
+    description: Terminal UI for Microsoft Fabric. Run notebooks, refresh models, move items and deploy from git
     license: MIT
     install: |
       bin.install "futils"
@@ -43,7 +43,7 @@ scoops:
       owner: DanielAndreassen97
       name: scoop-bucket
     homepage: https://github.com/DanielAndreassen97/futils
-    description: Interactive CLI for working with Microsoft Fabric — run notebooks, move items, manage workspaces
+    description: Terminal UI for Microsoft Fabric. Run notebooks, refresh models, move items and deploy from git
 
 checksum:
   name_template: "checksums.txt"

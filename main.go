@@ -1,4 +1,4 @@
-// futils is an interactive CLI for Microsoft Fabric. It runs notebooks
+// futils is a terminal UI for Microsoft Fabric. It runs notebooks
 // with parameter overrides, refreshes semantic-model tables, copies
 // items between workspaces, and manages per-customer workspace configs.
 // Authentication is via Entra ID (Azure CLI public client) with tokens
